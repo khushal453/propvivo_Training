@@ -1,0 +1,16 @@
+C:\console12\bin\Debug\net11.0\console12.exe
+C:\console12\bin\Debug\net11.0\console12.deps.json
+C:\console12\bin\Debug\net11.0\console12.runtimeconfig.json
+C:\console12\bin\Debug\net11.0\console12.runtimeconfig.dev.json
+C:\console12\bin\Debug\net11.0\console12.dll
+C:\console12\bin\Debug\net11.0\console12.pdb
+C:\console12\obj\Debug\net11.0\console12.GeneratedMSBuildEditorConfig.editorconfig
+C:\console12\obj\Debug\net11.0\console12.AssemblyInfoInputs.cache
+C:\console12\obj\Debug\net11.0\console12.AssemblyInfo.cs
+C:\console12\obj\Debug\net11.0\console12.csproj.CoreCompileInputs.cache
+C:\console12\obj\Debug\net11.0\console12.dll
+C:\console12\obj\Debug\net11.0\refint\console12.dll
+C:\console12\obj\Debug\net11.0\console12.pdb
+C:\console12\obj\Debug\net11.0\console12.genruntimeconfig.cache
+C:\console12\obj\Debug\net11.0\ref\console12.dll
+C:\console12\obj\Debug\net11.0\console12.csproj.Up2Date
