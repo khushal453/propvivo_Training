@@ -14,3 +14,4 @@ C:\console12\obj\Debug\net11.0\console12.pdb
 C:\console12\obj\Debug\net11.0\console12.genruntimeconfig.cache
 C:\console12\obj\Debug\net11.0\ref\console12.dll
 C:\console12\obj\Debug\net11.0\console12.csproj.Up2Date
+C:\console12\obj\Debug\net11.0\console12.sourcelink.json

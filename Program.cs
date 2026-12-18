@@ -47,3 +47,33 @@ int.TryParse(Console.ReadLine(), out int birthyear);
 
 //string interpolation($"")
 Console.WriteLine($"hi {name12},you are roughly {2026- birthyear} years old");
+
+//after applying validation 
+var attempt = 3;
+start:
+Console.Write("enter your name: ");
+if (string.IsNullOrEmpty(name12))
+{
+    attempt--;
+    if ( attempt == 0 )
+    {
+       goto attemptCompleted;
+
+    }
+    else
+    {
+        Console.WriteLine($"You have {attempt} attempt remain.");
+    }
+    goto start;
+}
+year:
+Console.Write("enter your birth year(yyyy): ");
+int.TryParse(Console.ReadLine(), out int birthyear1);
+
+//string interpolation 
+Console.WriteLine($"hi {name12}, you roughly {DateTime.Now.Year - birthyear1} years old");
+attemptCompleted:
+Console.WriteLine($"your all atempts are over please try after sometine. thankyou");
+
+    
+
