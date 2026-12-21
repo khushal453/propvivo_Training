@@ -13,9 +13,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\day 4\\day 4.csproj",
-      "projectName": "day 4",
-      "projectPath": "C:\\day 4\\day 4.csproj",
+      "projectUniqueName": "C:\\day 4\\console12.csproj",
+      "projectName": "console12",
+      "projectPath": "C:\\day 4\\console12.csproj",
       "packagesPath": "C:\\Users\\student\\.nuget\\packages\\",
       "outputPath": "C:\\day 4\\obj\\",
       "projectStyle": "PackageReference",
@@ -380,5 +380,13 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Problem reading the cache file C:\\day 4\\obj\\project.nuget.cache : '<' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 2 | BytePositionInLine: 0."
+    }
+  ]
 }

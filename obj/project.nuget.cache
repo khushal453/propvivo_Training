@@ -1,8 +1,18 @@
 {
   "version": 2,
-  "dgSpecHash": "YG7T5n7FAk4=",
+  "dgSpecHash": "mCeDcdTclxs=",
   "success": true,
-  "projectFilePath": "C:\\day 4\\day 4.csproj",
+  "projectFilePath": "C:\\day 4\\console12.csproj",
   "expectedPackageFiles": [],
-  "logs": []
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "message": "Problem reading the cache file C:\\day 4\\obj\\project.nuget.cache : '<' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 2 | BytePositionInLine: 0.",
+      "projectPath": "C:\\day 4\\console12.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\day 4\\console12.csproj",
+      "targetGraphs": []
+    }
+  ]
 }
